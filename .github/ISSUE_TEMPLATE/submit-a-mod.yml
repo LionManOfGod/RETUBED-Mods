@@ -1,0 +1,136 @@
+name: Submit a mod
+description: Add a mod to the list, or a new version of a listed mod, without using git.
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Release the mod on your own GitHub repository first. A reviewer writes the entry from this form. Read [Contributing](https://github.com/TimBuckrue/RETUBED-Mods/blob/main/CONTRIBUTING.md) before you submit.
+  - type: input
+    id: id
+    attributes:
+      label: Mod ID
+      description: As RETUBED's Mods page shows it. A BepInEx plugin's GUID, or a Quest mod's id from its mod.json.
+      placeholder: example.author.examplemod
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - BepInEx plugin (.dll or .zip)
+        - Quest mod (.h3mod)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Up to 60 characters.
+      placeholder: Example Mod
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author
+      description: Up to 60 characters.
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One line, up to 200 characters, that says what the mod changes.
+    validations:
+      required: true
+  - type: input
+    id: home
+    attributes:
+      label: Home page
+      placeholder: https://github.com/example/example-mod
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: Such as MIT. Write "none stated" if the mod has none.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: As RETUBED's Mods page shows it.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Download
+      description: The file on your GitHub release page.
+      placeholder: https://github.com/example/example-mod/releases/download/v1.0.0/ExampleAuthor-Example_Mod-1.0.0.zip
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256
+      description: Optional. The reviewer checks it against the download.
+  - type: input
+    id: game_builds
+    attributes:
+      label: Game builds tested
+      description: As in RETUBED's README.
+      placeholder: v200596
+    validations:
+      required: true
+  - type: input
+    id: retubed_min
+    attributes:
+      label: Lowest RETUBED version
+      placeholder: 0.2.15
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Listed mods this version needs, one per line, by ID, with a minimum version if there is one. Leave it empty if there are none.
+      placeholder: example.author.examplelib 1.0.0
+  - type: input
+    id: picture
+    attributes:
+      label: Picture
+      description: Optional. A picture on GitHub, such as one in your repository.
+  - type: dropdown
+    id: tags
+    attributes:
+      label: Tags
+      description: Optional. Up to three.
+      multiple: true
+      options:
+        - weapons
+        - items
+        - levels
+        - gameplay
+        - interface
+        - visuals
+        - audio
+        - tools
+        - library
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Permission
+      options:
+        - label: I am the mod's author, or I have the author's permission to submit it.
+          required: true
+        - label: The download is the author's own release, not a copy or a repack.
+          required: true
+        - label: The mod follows the rules in Contributing. It holds no files of H3VR2 or H3VR and no one else's work without permission.
+          required: true

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.zip binary
+*.dll binary
+*.h3mod binary
+*.png binary

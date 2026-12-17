@@ -1,0 +1,35 @@
+name: Remove a mod
+description: Take a mod off the list. An author's request is always granted.
+title: "Remove: "
+labels: ["removal"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Mod ID
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is asking
+      options:
+        - I am the mod's author
+        - The mod uses my work without permission
+        - Someone else
+    validations:
+      required: true
+  - type: dropdown
+    id: which
+    attributes:
+      label: What to remove
+      options:
+        - The whole mod
+        - Some versions
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The versions to remove, if not all. For your work used without permission, say what was taken and where your original is. An author need give no reason.

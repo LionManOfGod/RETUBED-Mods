@@ -1,0 +1,34 @@
+{
+  "id": "example.author.examplemod",
+  "kind": "bepinex",
+  "name": "Example Mod",
+  "author": "example.author",
+  "description": "Adds a button to the Hub that writes a line to the log.",
+  "home": "https://github.com/example/example-mod",
+  "license": "MIT",
+  "picture": "https://raw.githubusercontent.com/example/example-mod/main/picture.png",
+  "tags": ["tools"],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "url": "https://github.com/example/example-mod/releases/download/v1.1.0/ExampleAuthor-Example_Mod-1.1.0.zip",
+      "file": "ExampleAuthor-Example_Mod-1.1.0.zip",
+      "size": 48213,
+      "sha256": "44d713dfb9c558e65f34cb0b09455213efbfb45a8ea70ce5a8ad14a0c3efa07c",
+      "game_builds": ["v200596"],
+      "retubed_min": "0.2.15",
+      "dependencies": [
+        {"id": "example.author.examplelib", "min_version": "1.0.0"}
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/example/example-mod/releases/download/v1.0.0/ExampleAuthor-Example_Mod-1.0.0.zip",
+      "file": "ExampleAuthor-Example_Mod-1.0.0.zip",
+      "size": 47960,
+      "sha256": "2f57cd0817254a985b5b3aed55f3f826c9bd7992e0aebdda0d2d7c4ffaac05b8",
+      "game_builds": ["v200596"],
+      "retubed_min": "0.2.14"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TimBuckrue/RETUBED-Mods/blob/main/schema/mod.schema.json",
+  "title": "RETUBED mod entry",
+  "description": "One file in mods/, named after the mod's ID. tools/validate.py checks these rules and a few a schema cannot say: the file name, IDs used once across the list, dependencies that are listed, and the download itself.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "name", "author", "description", "home", "license", "versions"],
+  "properties": {
+    "id": {
+      "description": "The ID RETUBED's Mods page gives the mod. A BepInEx plugin: the GUID in [BepInPlugin]. A package with no plugin attribute: its folder name, such as Author-Name. A Quest mod: the id in its mod.json.",
+      "$ref": "#/$defs/id"
+    },
+    "kind": {
+      "description": "bepinex: a .dll or a .zip of BepInEx 5 plugins. h3mod: a Quest mod.",
+      "enum": ["bepinex", "h3mod"]
+    },
+    "name": {"$ref": "#/$defs/line", "maxLength": 60},
+    "author": {"$ref": "#/$defs/line", "maxLength": 60},
+    "description": {"description": "One line that says what the mod changes.", "$ref": "#/$defs/line", "maxLength": 200},
+    "home": {"description": "The mod's home page.", "$ref": "#/$defs/https"},
+    "license": {"description": "The mod's license, such as MIT, or \"none stated\".", "$ref": "#/$defs/line", "maxLength": 60},
+    "picture": {
+      "description": "A picture of the mod, on github.com, raw.githubusercontent.com, or user-images.githubusercontent.com.",
+      "$ref": "#/$defs/https"
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {"enum": ["weapons", "items", "levels", "gameplay", "interface", "visuals", "audio", "tools", "library"]}
+    },
+    "provides": {
+      "description": "BepInEx only: the GUIDs of the other plugins in the same file, so other mods can depend on them.",
+      "type": "array",
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/id"}
+    },
+    "versions": {"type": "array", "minItems": 1, "maxItems": 50, "items": {"$ref": "#/$defs/version"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]{0,99}$"},
+    "line": {"type": "string", "minLength": 1, "pattern": "^\\S(?:[^\\x00-\\x1f\\x7f]*\\S)?$"},
+    "https": {"type": "string", "maxLength": 500, "pattern": "^https://[^\\s@]+$"},
+    "number_version": {"type": "string", "pattern": "^\\d{1,9}(\\.\\d{1,9}){0,3}$"},
+    "version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "url", "file", "size", "sha256", "game_builds", "retubed_min"],
+      "properties": {
+        "version": {"description": "The mod's own version, as RETUBED's Mods page shows it.", "$ref": "#/$defs/number_version"},
+        "url": {
+          "description": "The author's own release file: https://github.com/<owner>/<repo>/releases/download/<tag>/<file>.",
+          "$ref": "#/$defs/https"
+        },
+        "file": {"description": "The file's name. The url ends in it.", "type": "string", "minLength": 1, "maxLength": 120},
+        "size": {"description": "The file's size in bytes.", "type": "integer", "minimum": 1, "maximum": 2147483648},
+        "sha256": {"description": "The file's SHA-256, in lowercase.", "type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "game_builds": {
+          "description": "The game builds the author tested this version on, such as v200596.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^v\\d{4,9}$"}
+        },
+        "retubed_min": {"description": "The lowest RETUBED version it needs.", "type": "string", "pattern": "^\\d{1,4}\\.\\d{1,4}\\.\\d{1,4}$"},
+        "dependencies": {
+          "description": "Mods this version needs, by ID. Each must be in the list.",
+          "type": "array",
+          "maxItems": 30,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id"],
+            "properties": {
+              "id": {"$ref": "#/$defs/id"},
+              "min_version": {"$ref": "#/$defs/number_version"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

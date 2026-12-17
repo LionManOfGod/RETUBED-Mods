@@ -1,0 +1,44 @@
+# Checks every pull request: the unit tests, the entries, and the files that are new or changed.
+#
+# It runs on pull_request, not pull_request_target. pull_request runs a fork's code with a read-only token and no
+# secrets, so a submission cannot write to this repository or read anything private. pull_request_target would run
+# with this repository's write token, which is the wrong trade for checking files from strangers.
+#
+# The checker that decides is main's own copy of tools/validate.py, so a pull request cannot loosen the rules it is
+# checked by. The pull request's copy of the tests still runs, for changes to the tools themselves.
+name: Check entries
+
+on:
+  pull_request:
+
+# contents: read is what the checkout needs. Nothing else is granted, so every other permission is none.
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          path: pr
+          fetch-depth: 0              # the base commit is needed to find the downloads that are new or changed
+          persist-credentials: false  # the token is not left in git's config for later steps
+
+      - name: Check out main's checker
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: Unit tests
+        working-directory: pr
+        run: python3 -I -m unittest
+
+      - name: Check entries and downloads
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 -I base/tools/validate.py --root pr --download --base-ref "$BASE_SHA"

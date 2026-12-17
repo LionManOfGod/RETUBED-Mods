@@ -1,0 +1,22 @@
+{
+  "id": "example.author.examplelib",
+  "kind": "bepinex",
+  "name": "Example Library",
+  "author": "example.author",
+  "description": "Shared code that Example Mod needs. It changes nothing in the game by itself.",
+  "home": "https://github.com/example/example-lib",
+  "license": "none stated",
+  "tags": ["library"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/example/example-lib/releases/download/v1.0.0/ExampleLib.dll",
+      "file": "ExampleLib.dll",
+      "size": 8704,
+      "sha256": "9d7d3d1b4c1a0e0f5b6e2c8a7f3d4b5c6a7e8f9d0c1b2a3f4e5d6c7b8a9f0e1d",
+      "game_builds": ["v200596"],
+      "retubed_min": "0.2.14",
+      "dependencies": []
+    }
+  ]
+}

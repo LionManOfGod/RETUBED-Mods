@@ -1,0 +1,52 @@
+name: Report a problem with a listed mod
+description: A listed mod whose download is broken, whose entry is wrong, or that breaks a rule.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A bug in a mod goes to its author, on the mod's home page. Use this form for problems with the list itself. For a mod that does harm, use the Security tab instead. See [Security](https://github.com/TimBuckrue/RETUBED-Mods/blob/main/SECURITY.md).
+  - type: input
+    id: id
+    attributes:
+      label: Mod ID
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong
+      options:
+        - The download is gone or does not match its entry
+        - The entry's name, version, or description is wrong
+        - It does not work on the game build its entry lists
+        - It holds files of the game or someone else's work
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you did and what happened. Attach LogOutput.log for a mod that does not load.
+    validations:
+      required: true
+  - type: input
+    id: retubed
+    attributes:
+      label: RETUBED version and game build
+      placeholder: 0.2.15, v200596
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Checked
+      options:
+        - label: The problem is with the list or the download, not a bug in the mod.
+          required: true
