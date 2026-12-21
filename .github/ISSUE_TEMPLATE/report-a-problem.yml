@@ -42,7 +42,7 @@ body:
     id: retubed
     attributes:
       label: RETUBED version and game build
-      placeholder: 0.2.15, v200596
+      placeholder: 0.2.20, v200599
   - type: checkboxes
     id: checked
     attributes:

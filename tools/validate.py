@@ -276,10 +276,10 @@ def check_version(v, kind, where, problems, seen):
     if 'game_builds' in v and (not isinstance(gb, list) or not 0 < len(gb) <= 20 or
                                any(not isinstance(x, str) or not GAME_BUILD.match(x) for x in gb) or
                                len(set(gb)) != len(gb)):
-        problems.add(where, 'game_builds must list 1 to 20 game builds such as v200596, each once')
+        problems.add(where, 'game_builds must list 1 to 20 game builds such as v200599, each once')
     rm = v.get('retubed_min')
     if 'retubed_min' in v and (not isinstance(rm, str) or not RETUBED_VERSION.match(rm)):
-        problems.add(where, 'retubed_min must be a RETUBED version such as 0.2.15')
+        problems.add(where, 'retubed_min must be a RETUBED version such as 0.2.20')
     deps = v.get('dependencies', [])
     if not isinstance(deps, list) or len(deps) > 30:
         problems.add(where, 'dependencies must be a list of up to 30')

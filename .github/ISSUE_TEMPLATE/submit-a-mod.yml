@@ -86,14 +86,14 @@ body:
     attributes:
       label: Game builds tested
       description: As in RETUBED's README.
-      placeholder: v200596
+      placeholder: v200599
     validations:
       required: true
   - type: input
     id: retubed_min
     attributes:
       label: Lowest RETUBED version
-      placeholder: 0.2.15
+      placeholder: 0.2.20
     validations:
       required: true
   - type: textarea

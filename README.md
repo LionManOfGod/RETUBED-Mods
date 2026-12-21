@@ -26,7 +26,7 @@ To update, add the new version to the top of your entry's `versions`, the same t
 - The file is the author's own GitHub release, a `.dll`, `.zip`, or `.h3mod`.
 - The ID is the one RETUBED's Mods page shows for the mod. A BepInEx plugin's ID is its GUID. A Quest mod's ID is the `id` in its `mod.json`.
 - A one-line description that says what the mod changes.
-- The game build you tested it on, such as `v200596`, and the lowest RETUBED version it needs.
+- The game build you tested it on, such as `v200599`, and the lowest RETUBED version it needs.
 
 The full rules, and what gets a mod refused or removed, are in [Contributing](CONTRIBUTING.md).
 
@@ -52,8 +52,8 @@ The full rules, and what gets a mod refused or removed, are in [Contributing](CO
       "file": "ExampleAuthor-Example_Mod-1.1.0.zip",
       "size": 48213,
       "sha256": "44d713dfb9c558e65f34cb0b09455213efbfb45a8ea70ce5a8ad14a0c3efa07c",
-      "game_builds": ["v200596"],
-      "retubed_min": "0.2.15",
+      "game_builds": ["v200599"],
+      "retubed_min": "0.2.20",
       "dependencies": [
         {"id": "example.author.examplelib", "min_version": "1.0.0"}
       ]
