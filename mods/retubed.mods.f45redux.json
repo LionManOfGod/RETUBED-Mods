@@ -1,0 +1,21 @@
+{
+  "id": "retubed.mods.f45redux",
+  "kind": "bepinex",
+  "name": "F45-Redux",
+  "author": "TimBuckrue",
+  "description": "Adds H3VR's Friendly 45 Range and Spooky 45 Range to the sandbox, built from your own copy of H3VR. Also adds the Thing Flinger and six flashlight attachments to the Vendo.",
+  "home": "https://github.com/TimBuckrue/F45-Redux",
+  "license": "MIT",
+  "tags": ["levels", "items"],
+  "versions": [
+    {
+      "version": "4.3.1",
+      "url": "https://github.com/TimBuckrue/F45-Redux/releases/download/v4.3.1/H3VR2-F45_Redux-4.3.1.zip",
+      "file": "H3VR2-F45_Redux-4.3.1.zip",
+      "size": 488123,
+      "sha256": "309de3a0650c40de50a56a6207384ed15af076cf9db9e72e4b92af2a14a1c8b8",
+      "game_builds": ["v200599"],
+      "retubed_min": "0.2.15"
+    }
+  ]
+}

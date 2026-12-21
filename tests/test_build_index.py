@@ -26,9 +26,16 @@ class Build(unittest.TestCase):
     def test_empty(self):
         self.assertEqual(B.build({}), b'{\n  "format": 1,\n  "mods": []\n}\n')
 
-    def test_this_repository_is_up_to_date(self):
+    def test_this_repository_has_a_well_formed_index(self):
+        # index.json is rebuilt on main after a merge, so in a pull request it may be one step behind mods/.
+        # What must always hold: it is the builder's own output for the mods it lists.
         with open(os.path.join(H.ROOT, 'index.json'), 'rb') as f:
-            self.assertEqual(f.read(), B.build({}))
+            data = f.read()
+        doc = json.loads(data)
+        self.assertEqual(doc['format'], B.V.FORMAT)
+        ids = [m['id'] for m in doc['mods']]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(data, B.build({m['id']: m for m in doc['mods']}))
 
     def test_order_and_shape(self):
         doc = json.loads(B.build(H.examples()))
