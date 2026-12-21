@@ -1,6 +1,6 @@
 # RETUBED-Mods
 
-A list of mods for [RETUBED](https://github.com/TimBuckrue/RETUBED), the PC VR rebuild of H3VR2. RETUBED will read this list in a later version.
+A list of mods for [RETUBED](https://github.com/TimBuckrue/RETUBED), the PC VR rebuild of H3VR2. RETUBED 0.2.20 and newer show it on the Mods page under **Browse...**.
 
 The list holds one small entry per mod. It does not hold the mods' files. Each file stays on its author's own GitHub release page, and the entry pins it by size and SHA-256.
 
