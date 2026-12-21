@@ -1,0 +1,21 @@
+{
+  "id": "flickpull.retubed",
+  "kind": "bepinex",
+  "name": "Flick Pull",
+  "author": "Rezic",
+  "description": "Gravity Glove-style grab mechanic. Point your hand at an item and flick your wrist to pull it toward you.",
+  "home": "https://github.com/reezic/H3VR2-FlickPull",
+  "license": "none stated",
+  "tags": ["gameplay"],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "url": "https://github.com/reezic/H3VR2-FlickPull/releases/download/1.3.0/Rezic-Flick_Pull-1.3.0.zip",
+      "file": "Rezic-Flick_Pull-1.3.0.zip",
+      "size": 37632,
+      "sha256": "16f583de296589f60022089ef3bdaf70611a62941fe3246fa46bb6789947de39",
+      "game_builds": ["v200599"],
+      "retubed_min": "0.2.19"
+    }
+  ]
+}
