@@ -85,6 +85,34 @@
           "dependencies": []
         }
       ]
+    },
+    {
+      "id": "retubed.tubekit",
+      "kind": "bepinex",
+      "name": "TubeKit",
+      "author": "TimBuckrue",
+      "description": "A shared library for RETUBED mods. Install it when a mod you want needs it.",
+      "home": "https://github.com/TimBuckrue/TubeKit",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "library"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/TimBuckrue/TubeKit/releases/download/v1.0.0/H3VR2-TubeKit-1.0.0.zip",
+          "file": "H3VR2-TubeKit-1.0.0.zip",
+          "size": 9559172,
+          "sha256": "db84806fbba9faebb1e86b3009fee28debecbdd4181f772c80fbe1d6b6dd6bd6",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.20",
+          "dependencies": []
+        }
+      ]
     }
   ]
 }
