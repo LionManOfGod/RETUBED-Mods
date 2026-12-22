@@ -1,0 +1,22 @@
+{
+  "id": "gratta.retubed.grenadepinbite",
+  "kind": "bepinex",
+  "name": "Grenade Pin Bite",
+  "author": "G-Ratta",
+  "description": "Pull grenade pins with your teeth. Hold the pin at your mouth, press the bite button, and yank the grenade away.",
+  "home": "https://github.com/G-Ratta/H3VR2-GrenadePinBite",
+  "license": "MIT",
+  "picture": "https://raw.githubusercontent.com/G-Ratta/H3VR2-GrenadePinBite/v1.0.0/package/icon.png",
+  "tags": ["gameplay"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/G-Ratta/H3VR2-GrenadePinBite/releases/download/v1.0.0/GRatta-Grenade_Pin_Bite-1.0.0.zip",
+      "file": "GRatta-Grenade_Pin_Bite-1.0.0.zip",
+      "size": 87912,
+      "sha256": "70a7c1d94c77aaf379e712af27ed0917f8c9f735562ee5f026221e44c730330c",
+      "game_builds": ["v200599"],
+      "retubed_min": "0.2.20"
+    }
+  ]
+}
