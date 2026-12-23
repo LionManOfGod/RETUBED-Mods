@@ -58,6 +58,146 @@
       ]
     },
     {
+      "id": "local.retubed.dispenserammo",
+      "kind": "bepinex",
+      "name": "Conventional Dispenser Ammo",
+      "author": "LionManOfGod",
+      "description": "Ammo terminals dispense standard FMJ or basic buckshot instead of frangible rounds, and fill magazines three times faster.",
+      "home": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.1.1",
+          "url": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo/releases/download/v1.1.1/LionManOfGod-Conventional_Dispenser_Ammo-1.1.1.zip",
+          "file": "LionManOfGod-Conventional_Dispenser_Ammo-1.1.1.zip",
+          "size": 7203,
+          "sha256": "f98825f5fe65fc983ca62521838714deb7f5df70948d276115ddcec2765e261b",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "local.retubed.facilityshuffle",
+      "kind": "bepinex",
+      "name": "Facility Shuffle",
+      "author": "LionManOfGod",
+      "description": "Shuffles the Bunker facilities, with tiered loot, gun rooms and more enemies.",
+      "home": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.12.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle/releases/download/v1.12.0/LionManOfGod-Facility_Shuffle-1.12.0.zip",
+          "file": "LionManOfGod-Facility_Shuffle-1.12.0.zip",
+          "size": 28125,
+          "sha256": "9212df11148a4d22c4ca715380e174ed1fbf39f614cbb245a87726cbfb7786d5",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "local.retubed.hitfeedback",
+      "kind": "bepinex",
+      "name": "Hit Feedback & Regen",
+      "author": "LionManOfGod",
+      "description": "Hurt sounds get louder and deeper the harder you are hit, and you slowly regain 1% of your health per second.",
+      "home": "https://github.com/LionManOfGod/RETUBED-HitFeedback",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.0.0/LionManOfGod-Hit_Feedback_Regen-1.0.0.zip",
+          "file": "LionManOfGod-Hit_Feedback_Regen-1.0.0.zip",
+          "size": 5698,
+          "sha256": "b42a4da08d48b80ffb4c34b561a483cb77da381d79c2dc55ae7dd554c2405531",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "local.retubed.quietfacility",
+      "kind": "bepinex",
+      "name": "Quiet Facility",
+      "author": "LionManOfGod",
+      "description": "Facility music stays silent until enemies hunt or fight you, and gets intense for alarms or big fights. Hub music only plays when a character there is suspicious or alerted.",
+      "home": "https://github.com/LionManOfGod/RETUBED-QuietFacility",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "audio"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-QuietFacility/releases/download/v1.2.0/LionManOfGod-Quiet_Facility-1.2.0.zip",
+          "file": "LionManOfGod-Quiet_Facility-1.2.0.zip",
+          "size": 6567,
+          "sha256": "04b7475c143f633681f40f1d43843c4ee14190eaeda74af98cb6e2d1a657896c",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "local.retubed.sprintbob",
+      "kind": "bepinex",
+      "name": "Sprint Bob",
+      "author": "LionManOfGod",
+      "description": "Run in place while you move to run faster. Your head's bobbing rhythm and height set the speed, up to a limit you choose in ConfiguR.",
+      "home": "https://github.com/LionManOfGod/RETUBED-SprintBob",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.8.1",
+          "url": "https://github.com/LionManOfGod/RETUBED-SprintBob/releases/download/v1.8.1/LionManOfGod-Sprint_Bob-1.8.1.zip",
+          "file": "LionManOfGod-Sprint_Bob-1.8.1.zip",
+          "size": 13131,
+          "sha256": "f2f1e0790bfb665f404c7200a467eae8662cd92b9887376516baacbce2a42dd7",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "retubed.mods.f45redux",
       "kind": "bepinex",
       "name": "F45-Redux",
