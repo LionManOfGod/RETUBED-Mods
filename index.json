@@ -301,6 +301,39 @@
       ]
     },
     {
+      "id": "retubed.mods.shouldertweaks",
+      "kind": "bepinex",
+      "name": "ShoulderTweaks",
+      "author": "TimBuckrue",
+      "description": "Two switches for a shouldered gun: no eye relief pull for scopes, and no virtual stock.",
+      "home": "https://github.com/TimBuckrue/ShoulderTweaks",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/TimBuckrue/ShoulderTweaks/releases/download/v1.0.0/H3VR2-ShoulderTweaks-1.0.0.zip",
+          "file": "H3VR2-ShoulderTweaks-1.0.0.zip",
+          "size": 7614,
+          "sha256": "78e7b954d0cb995eb402e1a77aae8eaf81fac210adddd01e878ede48cfde5288",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.20",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.1.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "retubed.tubekit",
       "kind": "bepinex",
       "name": "TubeKit",
