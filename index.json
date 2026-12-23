@@ -58,6 +58,40 @@
       ]
     },
     {
+      "id": "lionheartchip.doomtubed",
+      "kind": "bepinex",
+      "name": "DoomTubed",
+      "author": "LionHeartChip",
+      "description": "Play Doom in H3VR2: load your own DOOM or DOOM II WAD as a level, with VR guns, Doom's monsters, keys, music and intermissions. Bring your own WAD: no Doom data is included.",
+      "home": "https://github.com/LionHeartChiptuner/DoomTubed",
+      "license": "GPL-3.0",
+      "picture": null,
+      "tags": [
+        "levels",
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/LionHeartChiptuner/DoomTubed/releases/download/1.0.1/LionHeartChip-DoomTubed-1.0.1.zip",
+          "file": "LionHeartChip-DoomTubed-1.0.1.zip",
+          "size": 225322,
+          "sha256": "8a8106c6027c07d4125c064047ea037bce9ae8c56eb89464a9c8594af1abd268",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.20",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "local.retubed.dispenserammo",
       "kind": "bepinex",
       "name": "Conventional Dispenser Ammo",
