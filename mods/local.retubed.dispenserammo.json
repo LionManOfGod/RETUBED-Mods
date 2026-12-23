@@ -1,0 +1,25 @@
+{
+  "id": "local.retubed.dispenserammo",
+  "kind": "bepinex",
+  "name": "Conventional Dispenser Ammo",
+  "author": "LionManOfGod",
+  "description": "Ammo terminals dispense standard FMJ or basic buckshot instead of frangible rounds, and fill magazines three times faster.",
+  "home": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo",
+  "license": "MIT",
+  "tags": [
+    "gameplay"
+  ],
+  "versions": [
+    {
+      "version": "1.1.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo/releases/download/v1.1.1/LionManOfGod-Conventional_Dispenser_Ammo-1.1.1.zip",
+      "file": "LionManOfGod-Conventional_Dispenser_Ammo-1.1.1.zip",
+      "size": 7203,
+      "sha256": "f98825f5fe65fc983ca62521838714deb7f5df70948d276115ddcec2765e261b",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "local.retubed.sprintbob",
+  "kind": "bepinex",
+  "name": "Sprint Bob",
+  "author": "LionManOfGod",
+  "description": "Run in place while you move to run faster. Your head's bobbing rhythm and height set the speed, up to a limit you choose in ConfiguR.",
+  "home": "https://github.com/LionManOfGod/RETUBED-SprintBob",
+  "license": "MIT",
+  "tags": [
+    "gameplay"
+  ],
+  "versions": [
+    {
+      "version": "1.8.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-SprintBob/releases/download/v1.8.1/LionManOfGod-Sprint_Bob-1.8.1.zip",
+      "file": "LionManOfGod-Sprint_Bob-1.8.1.zip",
+      "size": 13131,
+      "sha256": "f2f1e0790bfb665f404c7200a467eae8662cd92b9887376516baacbce2a42dd7",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    }
+  ]
+}

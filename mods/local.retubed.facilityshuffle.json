@@ -1,0 +1,25 @@
+{
+  "id": "local.retubed.facilityshuffle",
+  "kind": "bepinex",
+  "name": "Facility Shuffle",
+  "author": "LionManOfGod",
+  "description": "Shuffles the Bunker facilities, with tiered loot, gun rooms and more enemies.",
+  "home": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle",
+  "license": "MIT",
+  "tags": [
+    "gameplay"
+  ],
+  "versions": [
+    {
+      "version": "1.12.0",
+      "url": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle/releases/download/v1.12.0/LionManOfGod-Facility_Shuffle-1.12.0.zip",
+      "file": "LionManOfGod-Facility_Shuffle-1.12.0.zip",
+      "size": 28125,
+      "sha256": "9212df11148a4d22c4ca715380e174ed1fbf39f614cbb245a87726cbfb7786d5",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    }
+  ]
+}
