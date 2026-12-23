@@ -92,6 +92,34 @@
       ]
     },
     {
+      "id": "lionmanofgod.coop",
+      "kind": "bepinex",
+      "name": "LionMan Coop",
+      "author": "LionManOfGod",
+      "description": "Unofficial co-op on your own saves. Uses LAN or Tailscale and can start its app. Sends position, gear, game events, and mic voice to players. Only play with people you trust. Hosts set guest rewards.",
+      "home": "https://github.com/LionManOfGod/RETUBED-Coop",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.4.0/LionManOfGod-LionMan_Coop-0.4.0.zip",
+          "file": "LionManOfGod-LionMan_Coop-0.4.0.zip",
+          "size": 751992,
+          "sha256": "e393b0b2c41141489f2a77b8415df51a7de0a898171191ef6f7fe3b30cb14335",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "local.retubed.dispenserammo",
       "kind": "bepinex",
       "name": "Conventional Dispenser Ammo",
