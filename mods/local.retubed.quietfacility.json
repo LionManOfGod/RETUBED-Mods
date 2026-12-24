@@ -3,13 +3,24 @@
   "kind": "bepinex",
   "name": "Quiet Facility",
   "author": "LionManOfGod",
-  "description": "Facility music stays silent until enemies hunt or fight you, and gets intense for alarms or big fights. Hub music only plays when a character there is suspicious or alerted.",
+  "description": "Facility music stays silent until enemies hunt or fight you, and gets intense in big fights. Hub music only plays when a character there is suspicious or alerted. Can update automatically from GitHub.",
   "home": "https://github.com/LionManOfGod/RETUBED-QuietFacility",
   "license": "MIT",
   "tags": [
     "audio"
   ],
   "versions": [
+    {
+      "version": "1.2.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-QuietFacility/releases/download/v1.2.1/LionManOfGod-Quiet_Facility-1.2.1.zip",
+      "file": "LionManOfGod-Quiet_Facility-1.2.1.zip",
+      "size": 6448,
+      "sha256": "11095f0e0b4d3fe8bc88b30b06fadc3e485750823f8682a6c230db13316df13a",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    },
     {
       "version": "1.2.0",
       "url": "https://github.com/LionManOfGod/RETUBED-QuietFacility/releases/download/v1.2.0/LionManOfGod-Quiet_Facility-1.2.0.zip",
