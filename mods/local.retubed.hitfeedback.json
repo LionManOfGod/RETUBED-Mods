@@ -3,13 +3,24 @@
   "kind": "bepinex",
   "name": "Hit Feedback & Regen",
   "author": "LionManOfGod",
-  "description": "Hurt sounds get louder and deeper the harder you are hit, and you slowly regain health at a rate you choose.",
+  "description": "Hurt sounds get louder and deeper the harder you are hit, and you slowly regain health at a rate and up to a limit you choose.",
   "home": "https://github.com/LionManOfGod/RETUBED-HitFeedback",
   "license": "MIT",
   "tags": [
     "gameplay"
   ],
   "versions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.2.0/LionManOfGod-Hit_Feedback_Regen-1.2.0.zip",
+      "file": "LionManOfGod-Hit_Feedback_Regen-1.2.0.zip",
+      "size": 7723,
+      "sha256": "46f82f97136d11cf828266280845db890560d34bfd036e766781cff1f0afc5ea",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    },
     {
       "version": "1.1.0",
       "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.1.0/LionManOfGod-Hit_Feedback_Regen-1.1.0.zip",
