@@ -2,6 +2,35 @@
   "format": 1,
   "mods": [
     {
+      "id": "chipr.blueprint-indicators",
+      "kind": "bepinex",
+      "name": "CHIPR Blueprint Indicators",
+      "author": "SandrosMaximus",
+      "description": "Shows which SpawnR blueprint recipes you already own on CHIPs in Hub and Facility VendOs.",
+      "home": "https://github.com/SandrosMaximus/ChiprBlueprintIndicators",
+      "license": "none stated",
+      "picture": "https://raw.githubusercontent.com/SandrosMaximus/ChiprBlueprintIndicators/main/media/new-to-owned.gif",
+      "tags": [
+        "gameplay",
+        "interface"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/SandrosMaximus/ChiprBlueprintIndicators/releases/download/v1.0.0/ChiprBlueprintIndicators.dll",
+          "file": "ChiprBlueprintIndicators.dll",
+          "size": 22528,
+          "sha256": "6c72155009865516bb0357d504aeeae1f0d67f3853b6120bf0dd29c09d23ea1e",
+          "game_builds": [
+            "v200596"
+          ],
+          "retubed_min": "0.2.14",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "flickpull.retubed",
       "kind": "bepinex",
       "name": "Flick Pull",
