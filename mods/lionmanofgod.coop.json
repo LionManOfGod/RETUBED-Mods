@@ -1,7 +1,7 @@
 {
   "id": "lionmanofgod.coop",
   "kind": "bepinex",
-  "name": "LionMan Coop",
+  "name": "Multiplayer by LionManOfGod",
   "author": "LionManOfGod",
   "description": "Unofficial co-op on your saves. Uses LAN or Tailscale and can start its app. Sends position, gear, game events, clothes pictures and mic voice. Only play with people you trust. Can update from GitHub.",
   "home": "https://github.com/LionManOfGod/RETUBED-Coop",
@@ -10,6 +10,17 @@
     "gameplay"
   ],
   "versions": [
+    {
+      "version": "0.14.0",
+      "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.14.0/LionManOfGod-LionMan_Coop-0.14.0.zip",
+      "file": "LionManOfGod-LionMan_Coop-0.14.0.zip",
+      "size": 3385309,
+      "sha256": "10d74304bad7fae3619cc33b3c34d2c110d5a8d29a423263b2e1386beddc50c6",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.21"
+    },
     {
       "version": "0.13.0",
       "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.13.0/LionManOfGod-LionMan_Coop-0.13.0.zip",
