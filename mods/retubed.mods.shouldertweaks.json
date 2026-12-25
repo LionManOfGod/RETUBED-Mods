@@ -14,7 +14,7 @@
       "file": "H3VR2-ShoulderTweaks-1.0.0.zip",
       "size": 7614,
       "sha256": "78e7b954d0cb995eb402e1a77aae8eaf81fac210adddd01e878ede48cfde5288",
-      "game_builds": ["v200599"],
+      "game_builds": ["v200599", "v200609"],
       "retubed_min": "0.2.20",
       "dependencies": [
         {
