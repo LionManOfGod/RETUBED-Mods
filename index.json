@@ -87,6 +87,40 @@
       ]
     },
     {
+      "id": "gratta.wristmenus",
+      "kind": "bepinex",
+      "name": "GRatta's Configurable Wrist Menus",
+      "author": "G-Ratta",
+      "description": "Configurable wrist panels of live text, for any mod to use. Adds nothing by itself.",
+      "home": "https://github.com/G-Ratta/GRattas-Configurable-Wrist-Menus",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "interface",
+        "library"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/G-Ratta/GRattas-Configurable-Wrist-Menus/releases/download/v0.1.0/GRatta-ConfigurableWristMenus-0.1.0.zip",
+          "file": "GRatta-ConfigurableWristMenus-0.1.0.zip",
+          "size": 9492,
+          "sha256": "4ae36d2a4dd9027cc914da4ad432d0518db262d65f14809f8236ebcc09803be2",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.20",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.2.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "lionheartchip.doomtubed",
       "kind": "bepinex",
       "name": "DoomTubed",
