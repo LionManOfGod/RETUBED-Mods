@@ -267,7 +267,7 @@
       "kind": "bepinex",
       "name": "Hit Feedback & Regen",
       "author": "LionManOfGod",
-      "description": "Hurt sounds get louder and deeper the harder you are hit, and you slowly regain 1% of your health per second.",
+      "description": "Hurt sounds get louder and deeper the harder you are hit, and you slowly regain health at a rate and up to a limit you choose.",
       "home": "https://github.com/LionManOfGod/RETUBED-HitFeedback",
       "license": "MIT",
       "picture": null,
@@ -276,6 +276,42 @@
       ],
       "provides": [],
       "versions": [
+        {
+          "version": "1.2.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.2.0/LionManOfGod-Hit_Feedback_Regen-1.2.0.zip",
+          "file": "LionManOfGod-Hit_Feedback_Regen-1.2.0.zip",
+          "size": 7723,
+          "sha256": "46f82f97136d11cf828266280845db890560d34bfd036e766781cff1f0afc5ea",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.1.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.1.0/LionManOfGod-Hit_Feedback_Regen-1.1.0.zip",
+          "file": "LionManOfGod-Hit_Feedback_Regen-1.1.0.zip",
+          "size": 7585,
+          "sha256": "47e5d3faa7500f955b61bb4a20300e55a912f1d251191ae8688f4dced4afcb51",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.0.1/LionManOfGod-Hit_Feedback_Regen-1.0.1.zip",
+          "file": "LionManOfGod-Hit_Feedback_Regen-1.0.1.zip",
+          "size": 5607,
+          "sha256": "b278825beb88770ca944de2b16fa45464bbb1c01c08f7364dc4182d7d1dbd8f3",
+          "game_builds": [
+            "v200599"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
         {
           "version": "1.0.0",
           "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.0.0/LionManOfGod-Hit_Feedback_Regen-1.0.0.zip",
