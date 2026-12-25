@@ -1,0 +1,32 @@
+{
+  "id": "gratta.gamemodes",
+  "kind": "bepinex",
+  "name": "GRatta's GameModes",
+  "author": "G-Ratta",
+  "description": "Free For All, Gun Game, and Survival matches on supported maps, started from a GAME MODES screen on the VendO, and a framework for other mods to add modes.",
+  "home": "https://github.com/G-Ratta/GRattas-GameModes",
+  "license": "MIT",
+  "tags": [
+    "gameplay",
+    "tools"
+  ],
+  "versions": [
+    {
+      "version": "0.2.8",
+      "url": "https://github.com/G-Ratta/GRattas-GameModes/releases/download/v0.2.8/GRatta-GameModes-0.2.8.zip",
+      "file": "GRatta-GameModes-0.2.8.zip",
+      "size": 36102,
+      "sha256": "58ee736a159a1f4d86b3a7732ef45474f89fc25bb6021ed092c0a00bd6d0aed6",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.20",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.0"
+        }
+      ]
+    }
+  ]
+}
