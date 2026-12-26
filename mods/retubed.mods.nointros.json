@@ -1,0 +1,21 @@
+{
+  "id": "retubed.mods.nointros",
+  "kind": "bepinex",
+  "name": "NoIntros",
+  "author": "TimBuckrue",
+  "description": "Skips the logo screens at start. Can open your last save and pick Seated or Standing for you.",
+  "home": "https://github.com/TimBuckrue/NoIntros",
+  "license": "MIT",
+  "tags": ["tools"],
+  "versions": [
+    {
+      "version": "1.2.5",
+      "url": "https://github.com/TimBuckrue/NoIntros/releases/download/v1.2.5/H3VR2-NoIntros-1.2.5.zip",
+      "file": "H3VR2-NoIntros-1.2.5.zip",
+      "size": 22064,
+      "sha256": "1ae1ba32967036fbfdf03950c800b90641f77acc328070a255d690d2ca49dd30",
+      "game_builds": ["v200609"],
+      "retubed_min": "0.3.1"
+    }
+  ]
+}
