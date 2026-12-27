@@ -3,7 +3,7 @@
   "kind": "bepinex",
   "name": "Multiplayer by LionManOfGod",
   "author": "LionManOfGod",
-  "description": "Unofficial co-op by internet (Epic), Tailscale or LAN. Sends name, position, gear, stash, game events, clothes pictures and mic voice. PvP raids can join you with strangers. Updates from GitHub.",
+  "description": "Unofficial co-op by internet (Epic), Tailscale or LAN. Sends name, position, gear, stash, mod names, clothes pictures and mic voice. PvP raids: strangers. Updates and, if you agree, mods from GitHub.",
   "home": "https://github.com/LionManOfGod/RETUBED-Coop",
   "license": "MIT",
   "tags": [
