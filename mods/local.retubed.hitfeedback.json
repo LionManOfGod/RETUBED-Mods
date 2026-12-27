@@ -11,6 +11,17 @@
   ],
   "versions": [
     {
+      "version": "1.3.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.3.1/LionManOfGod-Hit_Feedback_Regen-1.3.1.zip",
+      "file": "LionManOfGod-Hit_Feedback_Regen-1.3.1.zip",
+      "size": 8130,
+      "sha256": "4166f1205032b811efdd77ef13234cc39d23e42718c54637a6b035ee5c12ac10",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "1.3.0",
       "url": "https://github.com/LionManOfGod/RETUBED-HitFeedback/releases/download/v1.3.0/LionManOfGod-Hit_Feedback_Regen-1.3.0.zip",
       "file": "LionManOfGod-Hit_Feedback_Regen-1.3.0.zip",
