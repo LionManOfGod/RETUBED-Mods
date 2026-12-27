@@ -11,6 +11,17 @@
   ],
   "versions": [
     {
+      "version": "1.2.0",
+      "url": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo/releases/download/v1.2.0/LionManOfGod-Conventional_Dispenser_Ammo-1.2.0.zip",
+      "file": "LionManOfGod-Conventional_Dispenser_Ammo-1.2.0.zip",
+      "size": 9144,
+      "sha256": "62bc4245243391f80c251e3011552854d14fdbf1b6b82205fd1315403c598732",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "1.1.2",
       "url": "https://github.com/LionManOfGod/RETUBED-ConventionalDispenserAmmo/releases/download/v1.1.2/LionManOfGod-Conventional_Dispenser_Ammo-1.1.2.zip",
       "file": "LionManOfGod-Conventional_Dispenser_Ammo-1.1.2.zip",
