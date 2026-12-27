@@ -11,6 +11,17 @@
   ],
   "versions": [
     {
+      "version": "1.18.0",
+      "url": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle/releases/download/v1.18.0/LionManOfGod-Facility_Shuffle-1.18.0.zip",
+      "file": "LionManOfGod-Facility_Shuffle-1.18.0.zip",
+      "size": 35442,
+      "sha256": "78341df3f8b8e8e5d36876952e965f8b1a2bd02edc46836f159e22fcfea33114",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "1.17.1",
       "url": "https://github.com/LionManOfGod/RETUBED-FacilityShuffle/releases/download/v1.17.1/LionManOfGod-Facility_Shuffle-1.17.1.zip",
       "file": "LionManOfGod-Facility_Shuffle-1.17.1.zip",
