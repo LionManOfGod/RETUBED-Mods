@@ -222,6 +222,130 @@
       ]
     },
     {
+      "id": "lionmanofgod.bosses",
+      "kind": "bepinex",
+      "name": "Bosses",
+      "author": "LionManOfGod",
+      "description": "Five squads of rivals with their own faces, voices, guns and goals roam the facilities. Already part of Multiplayer by LionManOfGod. Can update from GitHub.",
+      "home": "https://github.com/LionManOfGod/RETUBED-Bosses",
+      "license": "MIT",
+      "picture": null,
+      "tags": [
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.4.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.0/LionManOfGod-Bosses-1.4.0.zip",
+          "file": "LionManOfGod-Bosses-1.4.0.zip",
+          "size": 76911317,
+          "sha256": "0479115b19ad08221a84dfbffc719421057daf895367d6786c2d773aabf79ead",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.3.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.3.0/LionManOfGod-Bosses-1.3.0.zip",
+          "file": "LionManOfGod-Bosses-1.3.0.zip",
+          "size": 72716862,
+          "sha256": "8ba52728fe68f11ca34746076c946c19d418aa1f13561e6556e3bb4c2ebe2e60",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.2.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.2.0/LionManOfGod-Bosses-1.2.0.zip",
+          "file": "LionManOfGod-Bosses-1.2.0.zip",
+          "size": 67933514,
+          "sha256": "b32e037372e0bb5fb42fff4db4857989693eba0e9ba4cf3099e5439b5c6e7bc7",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.1.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.1.0/LionManOfGod-Bosses-1.1.0.zip",
+          "file": "LionManOfGod-Bosses-1.1.0.zip",
+          "size": 67931673,
+          "sha256": "e83f1985720bd535c134919cedc02f0e7ad2beaf689e4f33f9267fbbee6ff4bd",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.4",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.0.4/LionManOfGod-Bosses-1.0.4.zip",
+          "file": "LionManOfGod-Bosses-1.0.4.zip",
+          "size": 67930579,
+          "sha256": "3c1a7e08be23ff6ce7f04c5ab8f0f193d29b78e853e76c23cc92d49a7d35d3a3",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.3",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.0.3/LionManOfGod-Bosses-1.0.3.zip",
+          "file": "LionManOfGod-Bosses-1.0.3.zip",
+          "size": 67930428,
+          "sha256": "21f08d088252473a076045c98b6b12e64a5072453f70f87a8d59f1a1ddf6e153",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.2",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.0.2/LionManOfGod-Bosses-1.0.2.zip",
+          "file": "LionManOfGod-Bosses-1.0.2.zip",
+          "size": 67930281,
+          "sha256": "2716886b1fe88803f15335c8b4dde23b61ae2e7310a0d1429ceb252d895ed4d3",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.0.1/LionManOfGod-Bosses-1.0.1.zip",
+          "file": "LionManOfGod-Bosses-1.0.1.zip",
+          "size": 67928640,
+          "sha256": "c30db009b9ffb65a2ee60a058e53d9742df3f2f327187833744e0b9b3d523a11",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.0.0/LionManOfGod-Bosses-1.0.0.zip",
+          "file": "LionManOfGod-Bosses-1.0.0.zip",
+          "size": 67928465,
+          "sha256": "e6c5d5252c917ea740fcd13a00d59e686c53c370d4fc0d31cfea8e5856340d89",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "lionmanofgod.coop",
       "kind": "bepinex",
       "name": "Multiplayer by LionManOfGod",
