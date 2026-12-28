@@ -1060,6 +1060,18 @@
       "provides": [],
       "versions": [
         {
+          "version": "1.3.0",
+          "url": "https://github.com/LionManOfGod/RETUBED-QuietFacility/releases/download/v1.3.0/LionManOfGod-Quiet_Facility-1.3.0.zip",
+          "file": "LionManOfGod-Quiet_Facility-1.3.0.zip",
+          "size": 7327,
+          "sha256": "db93208f07942f284bff4e8d01051ffc3f2fb89379f9336dbc5021b5747c4253",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.2.21",
+          "dependencies": []
+        },
+        {
           "version": "1.2.1",
           "url": "https://github.com/LionManOfGod/RETUBED-QuietFacility/releases/download/v1.2.1/LionManOfGod-Quiet_Facility-1.2.1.zip",
           "file": "LionManOfGod-Quiet_Facility-1.2.1.zip",
