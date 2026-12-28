@@ -17,6 +17,18 @@
       "provides": [],
       "versions": [
         {
+          "version": "1.0.1",
+          "url": "https://github.com/SandrosMaximus/ChiprBlueprintIndicators/releases/download/v1.0.1/ChiprBlueprintIndicators.dll",
+          "file": "ChiprBlueprintIndicators.dll",
+          "size": 26624,
+          "sha256": "649eaa4e9c23987efe91eaa1f47b14f013e5862a87252861c06ec96e0a2126a3",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.4",
+          "dependencies": []
+        },
+        {
           "version": "1.0.0",
           "url": "https://github.com/SandrosMaximus/ChiprBlueprintIndicators/releases/download/v1.0.0/ChiprBlueprintIndicators.dll",
           "file": "ChiprBlueprintIndicators.dll",
