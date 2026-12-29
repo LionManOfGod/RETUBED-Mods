@@ -1,0 +1,26 @@
+{
+  "id": "io.github.sandrosmaximus.taptoadd",
+  "kind": "bepinex",
+  "name": "Tap to Add",
+  "author": "SandrosMaximus",
+  "description": "Take extra rounds from a pocket one at a time. Keep holding the button you grabbed with and tap the other. For a double-barrel shotgun, take one shell with trigger and tap grip once for the second.",
+  "home": "https://github.com/SandrosMaximus/TapToAdd",
+  "license": "none stated",
+  "tags": [
+    "gameplay",
+    "items"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/SandrosMaximus/TapToAdd/releases/download/v1.0.0/TapToAdd.dll",
+      "file": "TapToAdd.dll",
+      "size": 13824,
+      "sha256": "cd53dd8a812aae4feb53421aeab270fca743d8b8fc1be5272de5cfad228f6ddb",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.4"
+    }
+  ]
+}
