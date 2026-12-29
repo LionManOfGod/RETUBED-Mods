@@ -108,6 +108,40 @@
       ],
       "versions": [
         {
+          "version": "1.0.2",
+          "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.0.2/floralys-Complete_H3VR2_Overhaul-1.0.2.zip",
+          "file": "floralys-Complete_H3VR2_Overhaul-1.0.2.zip",
+          "size": 101829693,
+          "sha256": "62fee4917ba78eb58a1bfd28117029b32759af76fa0e2c677b04deae080d866b",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.0",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.2.1"
+            }
+          ]
+        },
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.0.1/floralys-Complete_H3VR2_Overhaul-1.0.1.zip",
+          "file": "floralys-Complete_H3VR2_Overhaul-1.0.1.zip",
+          "size": 102379784,
+          "sha256": "0f45cb53da76f3f78facf340d04d2f7f25edfd26c2672d011199f6e3b911a852",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.0",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.2.1"
+            }
+          ]
+        },
+        {
           "version": "1.0.0",
           "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.0.0/floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
           "file": "floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
