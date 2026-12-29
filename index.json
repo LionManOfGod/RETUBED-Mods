@@ -71,6 +71,62 @@
       ]
     },
     {
+      "id": "floralys.difficulty",
+      "kind": "bepinex",
+      "name": "Complete H3VR2 Overhaul",
+      "author": "floralys",
+      "description": "Twenty-one mods in one: five raid difficulties with loot and XP to match, two bosses, better guns, grips, armor and chips, prestige, a new foregrip and two drums.",
+      "home": "https://github.com/danielmainus/Complete-H3VR2-Overhaul",
+      "license": "MIT",
+      "picture": "https://raw.githubusercontent.com/danielmainus/Complete-H3VR2-Overhaul/main/picture.png",
+      "tags": [
+        "weapons",
+        "items",
+        "gameplay"
+      ],
+      "provides": [
+        "floralys.ammoinfo",
+        "floralys.ammopouch",
+        "floralys.ammostack20",
+        "floralys.armor",
+        "floralys.armoredsosigs",
+        "floralys.bettergraphics",
+        "floralys.brightlasers",
+        "floralys.bulwark",
+        "floralys.cheapcapacity",
+        "floralys.fairloot",
+        "floralys.grips",
+        "floralys.gunbalance",
+        "floralys.moremustard",
+        "floralys.prestige",
+        "floralys.quickload",
+        "floralys.rk1drums",
+        "floralys.sharpscopes",
+        "floralys.shortdodge",
+        "floralys.smartchips",
+        "floralys.smoothraids"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.0.0/floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
+          "file": "floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
+          "size": 102379558,
+          "sha256": "3f959587eabc41dbcbbb764d3e58c9b4568e8831cc8e6c34a2a22347f3f8045e",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.0",
+          "dependencies": [
+            {
+              "id": "retubed.tubekit",
+              "min_version": "1.2.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "gratta.gamemodes",
       "kind": "bepinex",
       "name": "GRatta's GameModes",
