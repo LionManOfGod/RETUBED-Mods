@@ -11,6 +11,50 @@
   ],
   "versions": [
     {
+      "version": "1.4.4",
+      "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.4/LionManOfGod-Bosses-1.4.4.zip",
+      "file": "LionManOfGod-Bosses-1.4.4.zip",
+      "size": 76918112,
+      "sha256": "0f0053194725cd833ec54901be17010366f5faf7eb4397aad7e2492e26eba8a2",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
+      "version": "1.4.3",
+      "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.3/LionManOfGod-Bosses-1.4.3.zip",
+      "file": "LionManOfGod-Bosses-1.4.3.zip",
+      "size": 76918100,
+      "sha256": "dee4948422a1b4064ce216efb984c54ab83806c4fd3c024592f679bb07d5658f",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
+      "version": "1.4.2",
+      "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.2/LionManOfGod-Bosses-1.4.2.zip",
+      "file": "LionManOfGod-Bosses-1.4.2.zip",
+      "size": 76914570,
+      "sha256": "0cae24514a16fb84a69ebb649c59cf7800a99fffa49f1b0b2d95a21b24d4b809",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
+      "version": "1.4.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.1/LionManOfGod-Bosses-1.4.1.zip",
+      "file": "LionManOfGod-Bosses-1.4.1.zip",
+      "size": 76915031,
+      "sha256": "5aa3b28c1b0c37c7209d3d950a85da68959c32a9dce23a6dc2e748cb8eccc3f0",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "1.4.0",
       "url": "https://github.com/LionManOfGod/RETUBED-Bosses/releases/download/v1.4.0/LionManOfGod-Bosses-1.4.0.zip",
       "file": "LionManOfGod-Bosses-1.4.0.zip",
