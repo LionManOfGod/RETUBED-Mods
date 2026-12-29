@@ -256,6 +256,35 @@
       ]
     },
     {
+      "id": "io.github.sandrosmaximus.squoinfilter",
+      "kind": "bepinex",
+      "name": "Squoin Filter",
+      "author": "SandrosMaximus",
+      "description": "Reduce coin clutter in facility loot and enemy backpacks. Toggle 1, 5, 10, 20, and 50 Squoins in the wrist menu. Optionally replace skipped coins with larger ones to preserve value on average.",
+      "home": "https://github.com/SandrosMaximus/SquoinFilter",
+      "license": "none stated",
+      "picture": null,
+      "tags": [
+        "items",
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/SandrosMaximus/SquoinFilter/releases/download/v1.0.0/SquoinFilter.dll",
+          "file": "SquoinFilter.dll",
+          "size": 21504,
+          "sha256": "178550d469fd44411b65627740486c245af67d6c9bac3a0743d473ac8bca7b9e",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.4",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "io.github.sandrosmaximus.taptoadd",
       "kind": "bepinex",
       "name": "Tap to Add",
