@@ -256,6 +256,35 @@
       ]
     },
     {
+      "id": "io.github.sandrosmaximus.wrhcardguard",
+      "kind": "bepinex",
+      "name": "WRH Card Guard",
+      "author": "SandrosMaximus",
+      "description": "Keeps the WRH card needed for extraction from being recycled, even inside a backpack.",
+      "home": "https://github.com/SandrosMaximus/WRHCardGuard",
+      "license": "none stated",
+      "picture": null,
+      "tags": [
+        "items",
+        "gameplay"
+      ],
+      "provides": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/SandrosMaximus/WRHCardGuard/releases/download/v1.0.0/WRHCardGuard.dll",
+          "file": "WRHCardGuard.dll",
+          "size": 13824,
+          "sha256": "3a1a6727ca592dc3ec428235bc5736dbd15ce9dd5e853e1370c2769067177755",
+          "game_builds": [
+            "v200609"
+          ],
+          "retubed_min": "0.3.4",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "id": "lionheartchip.doomtubed",
       "kind": "bepinex",
       "name": "DoomTubed",
