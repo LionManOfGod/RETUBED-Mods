@@ -1,0 +1,32 @@
+{
+  "id": "gunrig.retubed",
+  "kind": "bepinex",
+  "name": "Gun Rig",
+  "author": "Lucas-Mathieu",
+  "description": "For physical gun stocks: the trigger hand alone holds long guns, one calibration lines up the sights of every rifle, and the virtual stock is off.",
+  "home": "https://github.com/Lucas-Mathieu/H3VR2-GunRig",
+  "license": "MIT",
+  "tags": [
+    "gameplay",
+    "weapons"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/Lucas-Mathieu/H3VR2-GunRig/releases/download/v1.0.0/Lucas_Mathieu-Gun_Rig-1.0.0.zip",
+      "file": "Lucas_Mathieu-Gun_Rig-1.0.0.zip",
+      "size": 21418,
+      "sha256": "e7f1741b65c3ae8e2d810e97ee7cf4b4f01ded19da3e39258fc872d60df04ce5",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.4",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.4.0"
+        }
+      ]
+    }
+  ]
+}
