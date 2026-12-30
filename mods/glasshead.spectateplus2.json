@@ -1,0 +1,27 @@
+{
+  "id": "glasshead.spectateplus2",
+  "kind": "bepinex",
+  "name": "SPECTATE+",
+  "author": "GLASSHEAD",
+  "description": "Spectator camera for the desktop window with a grabbable preview screen, several camera modes, and your own body in the picture.",
+  "home": "https://github.com/personthe/SpectatePlus",
+  "license": "AGPL-3.0",
+  "picture": "https://raw.githubusercontent.com/personthe/SpectatePlus/main/images/h3vr2/window.png",
+  "tags": [
+    "tools"
+  ],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "url": "https://github.com/personthe/SpectatePlus/releases/download/h3vr2-v0.5.0/SpectatePlus2-0.5.0.zip",
+      "file": "SpectatePlus2-0.5.0.zip",
+      "size": 430633,
+      "sha256": "3e9992f87cff4be903476b05eff96b2196c0403057e89760fd5e34ec8804b27d",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.4",
+      "dependencies": []
+    }
+  ]
+}
