@@ -1,0 +1,32 @@
+{
+  "id": "gunrig.magassist",
+  "kind": "bepinex",
+  "name": "Mag Assist",
+  "author": "Lucas-Mathieu",
+  "description": "A magazine held near the mag well goes in from farther away, for a gun held by its main grip. You set the distance and the angle.",
+  "home": "https://github.com/Lucas-Mathieu/H3VR2-MagAssist",
+  "license": "MIT",
+  "tags": [
+    "gameplay",
+    "weapons"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "url": "https://github.com/Lucas-Mathieu/H3VR2-MagAssist/releases/download/v1.0.1/Lucas_Mathieu-Mag_Assist-1.0.1.zip",
+      "file": "Lucas_Mathieu-Mag_Assist-1.0.1.zip",
+      "size": 9387,
+      "sha256": "d09a1cc259726340848e11fd2057412b110c17467429c38637a134321e5869e6",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.4",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.4.0"
+        }
+      ]
+    }
+  ]
+}
