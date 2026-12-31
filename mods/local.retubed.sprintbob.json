@@ -11,6 +11,17 @@
   ],
   "versions": [
     {
+      "version": "1.10.3",
+      "url": "https://github.com/LionManOfGod/RETUBED-SprintBob/releases/download/v1.10.3/LionManOfGod-Sprint_Bob-1.10.3.zip",
+      "file": "LionManOfGod-Sprint_Bob-1.10.3.zip",
+      "size": 10831,
+      "sha256": "68f9c13d5688b918f8354ae04f3e290b4ee4cb589efcf35fc3d84f795682a3db",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "1.10.2",
       "url": "https://github.com/LionManOfGod/RETUBED-SprintBob/releases/download/v1.10.2/LionManOfGod-Sprint_Bob-1.10.2.zip",
       "file": "LionManOfGod-Sprint_Bob-1.10.2.zip",
