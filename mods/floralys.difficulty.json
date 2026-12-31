@@ -3,7 +3,7 @@
   "kind": "bepinex",
   "name": "Complete H3VR2 Overhaul",
   "author": "floralys",
-  "description": "Twenty-one mods in one: five raid difficulties with loot and XP to match, two bosses, better guns, grips, armor and chips, prestige, a new foregrip and two drums.",
+  "description": "Twenty-one mods in one: five raid difficulties with loot and XP to match, two bosses, better guns, grips, armor and chips, prestige, a new foregrip, two drums and an armor piercing shell.",
   "home": "https://github.com/danielmainus/Complete-H3VR2-Overhaul",
   "license": "MIT",
   "picture": "https://raw.githubusercontent.com/danielmainus/Complete-H3VR2-Overhaul/main/picture.png",
@@ -35,6 +35,57 @@
     "floralys.ammostack20"
   ],
   "versions": [
+    {
+      "version": "1.4.0",
+      "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.4.0/floralys-Complete_H3VR2_Overhaul-1.4.0.zip",
+      "file": "floralys-Complete_H3VR2_Overhaul-1.4.0.zip",
+      "size": 104741819,
+      "sha256": "00dd579008aa7529ff42258ffd19af9b3064123832f86488750a2ebed70866cb",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.0",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.1"
+        }
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.3.0/floralys-Complete_H3VR2_Overhaul-1.3.0.zip",
+      "file": "floralys-Complete_H3VR2_Overhaul-1.3.0.zip",
+      "size": 102704141,
+      "sha256": "2a8d540af7d9f685bb91db65e9d7ac6dbd60c536c9fb44282cc1b94ab83fe3cd",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.0",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.1"
+        }
+      ]
+    },
+    {
+      "version": "1.2.2",
+      "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.2.2/floralys-Complete_H3VR2_Overhaul-1.2.2.zip",
+      "file": "floralys-Complete_H3VR2_Overhaul-1.2.2.zip",
+      "size": 102689228,
+      "sha256": "ff5d0c55745737a9b7de3d3d29051b7b948a052665ef6f6b1e783b21f4259a06",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.0",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.1"
+        }
+      ]
+    },
     {
       "version": "1.2.1",
       "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.2.1/floralys-Complete_H3VR2_Overhaul-1.2.1.zip",
