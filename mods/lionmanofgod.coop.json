@@ -11,6 +11,17 @@
   ],
   "versions": [
     {
+      "version": "0.54.1",
+      "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.54.1/LionManOfGod-LionMan_Coop-0.54.1.zip",
+      "file": "LionManOfGod-LionMan_Coop-0.54.1.zip",
+      "size": 78828543,
+      "sha256": "bbabda54e287a26a96b850f185d65d3a12af6f8dde63cbfbd2aae16bd684cd3b",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
+    {
       "version": "0.54.0",
       "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.54.0/LionManOfGod-LionMan_Coop-0.54.0.zip",
       "file": "LionManOfGod-LionMan_Coop-0.54.0.zip",
@@ -434,17 +445,6 @@
       "file": "LionManOfGod-LionMan_Coop-0.36.0.zip",
       "size": 69852277,
       "sha256": "199e2bda2723574ca5d3bd3a82c7e64495f20e712216e2cbb67aa1973dd18a92",
-      "game_builds": [
-        "v200609"
-      ],
-      "retubed_min": "0.2.21"
-    },
-    {
-      "version": "0.35.0",
-      "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.35.0/LionManOfGod-LionMan_Coop-0.35.0.zip",
-      "file": "LionManOfGod-LionMan_Coop-0.35.0.zip",
-      "size": 69839905,
-      "sha256": "1f04ff619e792824835272584b7060f256d5f7a3647e9b0a5a324b03d296a03f",
       "game_builds": [
         "v200609"
       ],
