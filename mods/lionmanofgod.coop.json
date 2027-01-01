@@ -3,13 +3,24 @@
   "kind": "bepinex",
   "name": "Multiplayer by LionManOfGod",
   "author": "LionManOfGod",
-  "description": "Unofficial co-op by internet (Epic), Tailscale or LAN. Sends name, position, gear, stash, mod names, clothes pictures and mic voice. PvP raids: strangers. Updates and, if you agree, mods from GitHub.",
+  "description": "Co-op via Epic, LAN or Tailscale. Sends name, position, gear, stash, blueprint flags, mod names, clothes images and voice. PvP raids with strangers. GitHub updates and optional mod downloads.",
   "home": "https://github.com/LionManOfGod/RETUBED-Coop",
   "license": "MIT",
   "tags": [
     "gameplay"
   ],
   "versions": [
+    {
+      "version": "0.57.3",
+      "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.57.3/LionManOfGod-LionMan_Coop-0.57.3.zip",
+      "file": "LionManOfGod-LionMan_Coop-0.57.3.zip",
+      "size": 78924877,
+      "sha256": "7357a3dd467c2e6c3ac05b4868ae858734d0f2acc68eee98c0a3a0b8876c9b26",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.2.21"
+    },
     {
       "version": "0.57.2",
       "url": "https://github.com/LionManOfGod/RETUBED-Coop/releases/download/v0.57.2/LionManOfGod-LionMan_Coop-0.57.2.zip",
