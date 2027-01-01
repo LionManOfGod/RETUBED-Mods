@@ -12,6 +12,18 @@
   ],
   "versions": [
     {
+      "version": "0.6.7",
+      "url": "https://github.com/personthe/SpectatePlus/releases/download/h3vr2-v0.6.7/SpectatePlus2-0.6.7.zip",
+      "file": "SpectatePlus2-0.6.7.zip",
+      "size": 432786,
+      "sha256": "63348659a5a4ba909ae963a971b1e05746e98a6298189caf9ca44f65f285bc64",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.4",
+      "dependencies": []
+    },
+    {
       "version": "0.6.0",
       "url": "https://github.com/personthe/SpectatePlus/releases/download/h3vr2-v0.6.0/SpectatePlus2-0.6.0.zip",
       "file": "SpectatePlus2-0.6.0.zip",
